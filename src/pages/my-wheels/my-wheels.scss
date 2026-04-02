@@ -1,0 +1,102 @@
+.page {
+  min-height: 100vh;
+  padding: 24rpx 32rpx 48rpx;
+  box-sizing: border-box;
+}
+
+.hero {
+  padding: 6rpx 6rpx 18rpx;
+}
+
+.h1 {
+  display: block;
+  font-size: 40rpx;
+  font-weight: 900;
+  color: #2b2a3c;
+}
+
+.h2 {
+  display: block;
+  margin-top: 8rpx;
+  font-size: 24rpx;
+  color: #6c6b7f;
+  line-height: 1.45;
+}
+
+.primary {
+  width: 100%;
+  border: none;
+  border-radius: 18rpx;
+  padding: 20rpx 0;
+  font-size: 28rpx;
+  color: #ffffff;
+  background: linear-gradient(135deg, #5b4ee8, #7a6bff);
+  margin-bottom: 18rpx;
+}
+
+.empty {
+  padding: 70rpx 12rpx;
+  text-align: center;
+}
+
+.e1 {
+  display: block;
+  font-size: 28rpx;
+  color: #2b2a3c;
+  font-weight: 700;
+}
+
+.e2 {
+  display: block;
+  margin-top: 10rpx;
+  font-size: 24rpx;
+  color: #8a8a9e;
+  line-height: 1.5;
+}
+
+.cards {
+  display: flex;
+  flex-direction: column;
+  gap: 14rpx;
+}
+
+.card {
+  padding: 22rpx;
+  border-radius: 18rpx;
+  background: #ffffffcc;
+  border: 1rpx solid #ebe7ff;
+  box-shadow: 0 14rpx 42rpx rgba(25, 20, 80, 0.06);
+}
+
+.card-top {
+  display: flex;
+  flex-direction: column;
+  gap: 8rpx;
+}
+
+.card-title {
+  font-size: 30rpx;
+  font-weight: 800;
+  color: #2b2a3c;
+}
+
+.card-meta {
+  font-size: 22rpx;
+  color: #8a8a9e;
+}
+
+.card-actions {
+  margin-top: 14rpx;
+  display: flex;
+  gap: 22rpx;
+}
+
+.link {
+  font-size: 24rpx;
+  color: #5b4ee8;
+}
+
+.danger {
+  font-size: 24rpx;
+  color: #e24a5a;
+}

@@ -1,0 +1,111 @@
+.page {
+  min-height: 100vh;
+  padding: 20rpx 32rpx 48rpx;
+  box-sizing: border-box;
+}
+
+.title-area {
+  padding: 10rpx 6rpx 16rpx;
+}
+
+.t1 {
+  display: block;
+  font-size: 38rpx;
+  font-weight: 900;
+  color: #2b2a3c;
+}
+
+.t2 {
+  display: block;
+  margin-top: 8rpx;
+  font-size: 24rpx;
+  color: #6c6b7f;
+  line-height: 1.4;
+}
+
+.stage {
+  margin-top: 8rpx;
+  display: flex;
+  justify-content: center;
+  position: relative;
+}
+
+.canvas {
+  width: 620rpx;
+  height: 620rpx;
+}
+
+.mask {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26rpx;
+  color: #6c6b7f;
+  text-align: center;
+  padding: 40rpx;
+}
+
+.actions {
+  margin-top: 18rpx;
+  display: flex;
+  flex-direction: column;
+  gap: 14rpx;
+}
+
+.actions-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12rpx;
+}
+
+.actions-row .ghost {
+  flex: 1;
+  min-width: 200rpx;
+}
+
+.spin {
+  border: none;
+  border-radius: 18rpx;
+  padding: 22rpx 0;
+  font-size: 30rpx;
+  color: #ffffff;
+  background: linear-gradient(135deg, #5b4ee8, #7a6bff);
+}
+
+.spin[disabled] {
+  opacity: 0.55;
+}
+
+.ghost {
+  border: none;
+  border-radius: 18rpx;
+  padding: 18rpx 0;
+  font-size: 26rpx;
+  color: #5b4ee8;
+  background: #eeebff;
+}
+
+.chips {
+  margin-top: 18rpx;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10rpx;
+}
+
+.chip {
+  font-size: 22rpx;
+  color: #5b4ee8;
+  background: #ffffff;
+  border: 1rpx solid #e7e2ff;
+  border-radius: 999rpx;
+  padding: 10rpx 14rpx;
+}
+
+.fine {
+  margin-top: 18rpx;
+  font-size: 22rpx;
+  color: #8a8a9e;
+  line-height: 1.45;
+}

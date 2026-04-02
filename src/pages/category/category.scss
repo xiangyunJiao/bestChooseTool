@@ -1,0 +1,87 @@
+.page {
+  height: 100vh;
+  padding: 22rpx 32rpx 48rpx;
+  box-sizing: border-box;
+}
+
+.head {
+  display: flex;
+  gap: 16rpx;
+  align-items: center;
+  padding: 22rpx;
+  border-radius: 22rpx;
+  background: linear-gradient(135deg, #ffffffcc, #ffffff);
+  border: 1rpx solid #ebe7ff;
+  box-shadow: 0 16rpx 44rpx rgba(25, 20, 80, 0.07);
+  margin-bottom: 18rpx;
+}
+
+.head-icon {
+  font-size: 56rpx;
+}
+
+.head-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.head-title {
+  display: block;
+  font-size: 34rpx;
+  font-weight: 800;
+  color: #2b2a3c;
+}
+
+.head-sub {
+  display: block;
+  margin-top: 8rpx;
+  font-size: 24rpx;
+  color: #6c6b7f;
+  line-height: 1.4;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 14rpx;
+}
+
+.leaf {
+  display: flex;
+  align-items: center;
+  padding: 22rpx;
+  border-radius: 18rpx;
+  background: #ffffff;
+  border: 1rpx solid #f0ecff;
+}
+
+.leaf-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.leaf-name {
+  display: block;
+  font-size: 28rpx;
+  font-weight: 700;
+  color: #2b2a3c;
+}
+
+.leaf-sub {
+  display: block;
+  margin-top: 8rpx;
+  font-size: 22rpx;
+  color: #8a8a9e;
+}
+
+.leaf-go {
+  font-size: 40rpx;
+  color: #cfcae6;
+}
+
+.empty {
+  padding: 80rpx 20rpx;
+  text-align: center;
+  color: #8a8a9e;
+  font-size: 26rpx;
+}
